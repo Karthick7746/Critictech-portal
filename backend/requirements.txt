@@ -1,0 +1,11 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+gunicorn
+psycopg2-binary
+dj-database-url
+whitenoise
+openpyxl
+
+Pillow
